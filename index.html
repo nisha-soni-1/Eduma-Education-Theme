@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+  =====================================================
+    FILE: index.html
+    PROJECT: Eduma – Become a Teacher | Static Clone
+    STRUCTURE: Exact clone of Eduma LMS WordPress Theme
+    DESIGN: Parallax + Clean Education Premium Style
+  =====================================================
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Become a Teacher – Eduma Education Theme</title>
+
+  <!-- ── Google Fonts ─────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- ── Font Awesome Icons ────────────────────────── -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- ── Main Stylesheet ───────────────────────────── -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════════
+       SECTION A: TOP UTILITY BAR
+       (Phone · Email · Demo · Register · Login)
+  ════════════════════════════════════════════════ -->
+  <div class="topbar" id="topbar">
+    <div class="topbar__wrap">
+
+      <!-- Left: contact info -->
+      <div class="topbar__left">
+        <span class="topbar__item">
+          <i class="fa-solid fa-phone"></i>
+          Contact us: &nbsp;<strong>(+88) 1990 6886</strong>
+        </span>
+        <span class="topbar__divider">|</span>
+        <span class="topbar__item">
+          <i class="fa-regular fa-envelope"></i>
+          <strong>info@eduma.com</strong>
+        </span>
+        <span class="topbar__divider">|</span>
+        <a href="#" class="topbar__item topbar__demo-link">
+          Demo account
+        </a>
+      </div>
+
+      <!-- Right: auth links -->
+      <div class="topbar__right">
+        <a href="#" class="topbar__auth">Register</a>
+        <span class="topbar__divider">|</span>
+        <a href="#" class="topbar__auth topbar__auth--login">
+          <i class="fa-regular fa-user"></i> Login
+        </a>
+      </div>
+
+    </div>
+  </div><!-- /topbar -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SECTION B: STICKY MAIN HEADER + NAVIGATION
+  ════════════════════════════════════════════════ -->
+  <header class="header" id="mainHeader">
+    <div class="header__wrap">
+
+      <!-- Logo -->
+      <a href="#" class="header__logo" aria-label="Eduma Home">
+        <div class="logo-box">
+          <i class="fa-solid fa-graduation-cap logo-icon"></i>
+          <span class="logo-text">edu<span class="logo-text--accent">ma</span></span>
+        </div>
+      </a>
+
+      <!-- ── Main Navigation ── -->
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav__list">
+
+          <!-- Home -->
+          <li class="nav__item">
+            <a href="#" class="nav__link nav__link--active">Home</a>
+          </li>
+
+          <!-- Demos (mega menu) -->
+          <li class="nav__item nav__item--mega">
+            <a href="#" class="nav__link">
+              Demos <i class="fa-solid fa-chevron-down nav__caret"></i>
+            </a>
+            <div class="mega-panel">
+              <div class="mega-panel__inner">
+                <div class="mega-col">
+                  <h4 class="mega-heading">POPULAR</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">Main Demo</a></li>
+                    <li><a href="#">Classic Eduma</a></li>
+                    <li><a href="#">Online Learning <span class="badge badge--hot">Hot</span></a></li>
+                    <li><a href="#">Marketplace <span class="badge badge--popular">Popular</span></a></li>
+                    <li><a href="#">Learning Platform</a></li>
+                    <li><a href="#">Education News</a></li>
+                    <li><a href="#">Ecommerce</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4 class="mega-heading">UNIVERSITY</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">University <span class="badge badge--new">New</span></a></li>
+                    <li><a href="#">Ivy League</a></li>
+                    <li><a href="#">Grad School</a></li>
+                    <li><a href="#">Stanford</a></li>
+                    <li><a href="#">Modern University</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4 class="mega-heading">ACADEMY</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">Udemy <span class="badge badge--hot">Hot</span></a></li>
+                    <li><a href="#">Coursera</a></li>
+                    <li><a href="#">New Art</a></li>
+                    <li><a href="#">Kid Art</a></li>
+                    <li><a href="#">Course Hub</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4 class="mega-heading">SCHOOL</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">Kindergarten</a></li>
+                    <li><a href="#">Online School</a></li>
+                    <li><a href="#">Language School</a></li>
+                  </ul>
+                  <h4 class="mega-heading" style="margin-top:18px">TECHNOLOGY</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">Edtech</a></li>
+                    <li><a href="#">Tech Camp</a></li>
+                    <li><a href="#">Crypto</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Courses (mega menu) -->
+          <li class="nav__item nav__item--mega">
+            <a href="#" class="nav__link">
+              Courses <i class="fa-solid fa-chevron-down nav__caret"></i>
+            </a>
+            <div class="mega-panel mega-panel--courses">
+              <div class="mega-panel__inner">
+                <div class="mega-col">
+                  <h4 class="mega-heading">FEATURED COURSES</h4>
+                  <ul class="mega-course-list">
+                    <li>
+                      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=60&q=70" alt="Course" />
+                      <a href="#">Introduction LearnPress – LMS plugin</a>
+                    </li>
+                    <li>
+                      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=60&q=70" alt="Course" />
+                      <a href="#">Create an LMS Website with LearnPress</a>
+                    </li>
+                    <li>
+                      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=60&q=70" alt="Course" />
+                      <a href="#">How To Teach An Online Course</a>
+                    </li>
+                  </ul>
+                  <a href="#" class="mega-view-all">View All →</a>
+                </div>
+                <div class="mega-col">
+                  <h4 class="mega-heading">COURSE LIST LAYOUT</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">Course List Default</a></li>
+                    <li><a href="#">Course List 1</a></li>
+                    <li><a href="#">Course List 2</a></li>
+                    <li><a href="#">Course List 3</a></li>
+                    <li><a href="#">Course List Marketplace</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4 class="mega-heading">COURSE GRID LAYOUT</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">Grid Marketplace</a></li>
+                    <li><a href="#">Grid No Sidebar</a></li>
+                    <li><a href="#">Grid Right Sidebar</a></li>
+                  </ul>
+                  <h4 class="mega-heading" style="margin-top:18px">CATEGORIES</h4>
+                  <ul class="mega-list">
+                    <li><a href="#">Coaching</a></li>
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Photography</a></li>
+                    <li><a href="#">Teaching Online</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Pages (dropdown) -->
+          <li class="nav__item nav__item--drop">
+            <a href="#" class="nav__link nav__link--current">
+              Pages <i class="fa-solid fa-chevron-down nav__caret"></i>
+            </a>
+            <ul class="dropdown">
+              <li class="dropdown__group-title">ABOUT</li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Gallery</a></li>
+              <li><a href="#">Events</a></li>
+              <li class="dropdown__divider"></li>
+              <li class="dropdown__group-title">BECOME A TEACHER</li>
+              <li><a href="#" class="dropdown__active">Become a Teacher</a></li>
+              <li class="dropdown__divider"></li>
+              <li class="dropdown__group-title">SUPPORT</li>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+          </li>
+
+          <!-- Blog -->
+          <li class="nav__item">
+            <a href="#" class="nav__link">Blog</a>
+          </li>
+
+          <!-- Elements -->
+          <li class="nav__item">
+            <a href="#" class="nav__link">Elements</a>
+          </li>
+
+          <!-- Buy Now (accent) -->
+          <li class="nav__item">
+            <a href="#" class="nav__link nav__link--buynow">Buy Now</a>
+          </li>
+
+        </ul>
+      </nav><!-- /nav -->
+
+      <!-- Mobile hamburger button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+    </div><!-- /header__wrap -->
+  </header><!-- /header -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SECTION C: HERO / PAGE TITLE BANNER
+       (Parallax background · Title · Breadcrumb)
+  ════════════════════════════════════════════════ -->
+  <section class="page-hero parallax-hero" id="pageHero" aria-label="Page banner">
+    <!-- Parallax BG layer (moved by JS) -->
+    <div class="parallax-bg" id="parallaxBg"></div>
+    <!-- Dark overlay -->
+    <div class="page-hero__overlay"></div>
+
+    <div class="page-hero__content">
+      <h1 class="page-hero__title">Become a Teacher</h1>
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item">
+            <a href="#" class="breadcrumb__link">
+              <i class="fa-solid fa-house"></i> Home
+            </a>
+          </li>
+          <li class="breadcrumb__item breadcrumb__item--sep">
+            <i class="fa-solid fa-chevron-right"></i>
+          </li>
+          <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">
+            Become a Teacher
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </section><!-- /page-hero -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SECTION D: BECOME A TEACHER — MAIN CONTENT
+       (Two columns: text left + image/form right)
+  ════════════════════════════════════════════════ -->
+  <section class="become-section" id="becomeSection">
+    <div class="site-container become-section__wrap">
+
+      <!-- ── Left Column: Text Content ── -->
+      <div class="become-section__text reveal-left">
+
+        <!-- Small eyebrow label -->
+        <p class="eyebrow"><i class="fa-solid fa-star"></i> Join Our Instructor Team</p>
+
+        <h2 class="section-title">
+          Become a Teacher at Eduma
+        </h2>
+
+        <p class="section-body">
+          Become an instructor and change people's lives — including your own. Whether you're a professional, hobbyist, or lifelong learner, share what you know and help others grow.
+        </p>
+
+        <p class="section-body">
+          Join more than <strong>3,400 active instructors</strong> from over <strong>165 countries</strong> who are already earning on the Eduma platform. All skill levels welcome — our tools make it easy to create and publish beautiful, engaging online courses.
+        </p>
+
+        <!-- Perk checklist -->
+        <ul class="perk-list">
+          <li class="perk-list__item">
+            <span class="perk-list__icon"><i class="fa-solid fa-check"></i></span>
+            Unlimited course creation with drag-&-drop builder
+          </li>
+          <li class="perk-list__item">
+            <span class="perk-list__icon"><i class="fa-solid fa-check"></i></span>
+            Earn up to 80% revenue on every student enrollment
+          </li>
+          <li class="perk-list__item">
+            <span class="perk-list__icon"><i class="fa-solid fa-check"></i></span>
+            Real-time analytics dashboard & student insights
+          </li>
+          <li class="perk-list__item">
+            <span class="perk-list__icon"><i class="fa-solid fa-check"></i></span>
+            Dedicated instructor support 24/7
+          </li>
+          <li class="perk-list__item">
+            <span class="perk-list__icon"><i class="fa-solid fa-check"></i></span>
+            Access to global student marketplace of 120K+ learners
+          </li>
+        </ul>
+
+        <a href="#howToBecome" class="btn btn--primary btn--lg smooth-scroll">
+          Start Teaching Today <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+      </div><!-- /become-section__text -->
+
+      <!-- ── Right Column: Floating Image Card ── -->
+      <div class="become-section__media reveal-right">
+
+        <!-- Main image with parallax tilt -->
+        <div class="media-card" id="mediaCard">
+          <img
+            src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=620&q=80"
+            alt="Instructor teaching online"
+            class="media-card__img"
+            loading="lazy"
+          />
+
+          <!-- Floating stat badge — top right -->
+          <div class="stat-badge stat-badge--tl">
+            <div class="stat-badge__icon stat-badge__icon--green">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <div class="stat-badge__info">
+              <strong>120K+</strong>
+              <span>Active Learners</span>
+            </div>
+          </div>
+
+          <!-- Floating rating badge — bottom left -->
+          <div class="stat-badge stat-badge--br">
+            <div class="stat-badge__icon stat-badge__icon--yellow">
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="stat-badge__info">
+              <strong>4.9 / 5.0</strong>
+              <span>Instructor Rating</span>
+            </div>
+          </div>
+        </div><!-- /media-card -->
+
+        <!-- Decorative blobs -->
+        <div class="blob blob--blue" aria-hidden="true"></div>
+        <div class="blob blob--yellow" aria-hidden="true"></div>
+
+      </div><!-- /become-section__media -->
+
+    </div>
+  </section><!-- /become-section -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SECTION E: HOW TO BECOME — TABS
+       (Login notice · 3 tab buttons · Tab panels)
+  ════════════════════════════════════════════════ -->
+  <section class="how-section" id="howToBecome">
+    <div class="site-container">
+
+      <!-- Section header -->
+      <div class="section-header">
+        <p class="eyebrow eyebrow--center">
+          <i class="fa-solid fa-chalkboard-user"></i> Get Started
+        </p>
+        <h2 class="section-title section-title--center">
+          How to Become a Teacher
+        </h2>
+        <p class="section-subtitle">
+          Follow three simple steps to launch your teaching career on Eduma.
+          Everything you need is right here — no tech skills required.
+        </p>
+      </div>
+
+      <!-- ── Login Notice Bar ── -->
+      <div class="login-notice" role="alert">
+        <i class="fa-solid fa-triangle-exclamation login-notice__icon"></i>
+        <p>
+          You must <a href="#" class="login-notice__link">login</a> to send your instructor request.
+          Don't have an account? <a href="#" class="login-notice__link">Register here</a>.
+        </p>
+      </div>
+
+      <!-- ── Tab Navigation Buttons ── -->
+      <div class="tabs" role="tablist" aria-label="Instructor steps">
+
+        <button
+          class="tab-btn tab-btn--active"
+          id="tab-btn-1"
+          role="tab"
+          aria-selected="true"
+          aria-controls="tab-panel-1"
+          data-target="tab-panel-1"
+        >
+          <span class="tab-btn__num">01</span>
+          <span class="tab-btn__body">
+            <i class="fa-solid fa-user-tie"></i>
+            Become an Instructor
+          </span>
+        </button>
+
+        <button
+          class="tab-btn"
+          id="tab-btn-2"
+          role="tab"
+          aria-selected="false"
+          aria-controls="tab-panel-2"
+          data-target="tab-panel-2"
+        >
+          <span class="tab-btn__num">02</span>
+          <span class="tab-btn__body">
+            <i class="fa-solid fa-scroll"></i>
+            Instructor Rules
+          </span>
+        </button>
+
+        <button
+          class="tab-btn"
+          id="tab-btn-3"
+          role="tab"
+          aria-selected="false"
+          aria-controls="tab-panel-3"
+          data-target="tab-panel-3"
+        >
+          <span class="tab-btn__num">03</span>
+          <span class="tab-btn__body">
+            <i class="fa-solid fa-book-open"></i>
+            Start with Courses
+          </span>
+        </button>
+
+      </div><!-- /tabs -->
+
+      <!-- ── Tab Panels ── -->
+      <div class="tab-panels">
+
+        <!-- Panel 1: Become an Instructor -->
+        <div
+          class="tab-panel tab-panel--active"
+          id="tab-panel-1"
+          role="tabpanel"
+          aria-labelledby="tab-btn-1"
+        >
+          <div class="tab-panel__inner">
+
+            <div class="tab-panel__content">
+              <h3 class="tab-panel__title">Apply to Become an Instructor</h3>
+              <p class="tab-panel__desc">
+                Start your journey by submitting a simple application. Tell us about your expertise, your course idea, and why you want to teach. Our team reviews every application within 2 business days.
+              </p>
+              <ul class="tab-ul">
+                <li><i class="fa-solid fa-circle-dot"></i> Create a free Eduma account</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Fill in your instructor profile completely</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Submit an application with your course proposal</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Get approved in 2 business days</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Start creating and publishing immediately</li>
+              </ul>
+              <div class="tab-panel__actions">
+                <a href="#" class="btn btn--primary">
+                  Apply Now <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#" class="btn btn--ghost">
+                  Learn More
+                </a>
+              </div>
+            </div>
+
+            <div class="tab-panel__image">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=520&q=80"
+                alt="Instructor applying online"
+                loading="lazy"
+              />
+            </div>
+
+          </div>
+        </div><!-- /panel-1 -->
+
+        <!-- Panel 2: Instructor Rules -->
+        <div
+          class="tab-panel"
+          id="tab-panel-2"
+          role="tabpanel"
+          aria-labelledby="tab-btn-2"
+          hidden
+        >
+          <div class="tab-panel__inner">
+
+            <div class="tab-panel__content">
+              <h3 class="tab-panel__title">Instructor Rules &amp; Guidelines</h3>
+              <p class="tab-panel__desc">
+                To protect our learners and maintain platform quality, all instructors must follow these guidelines. Violations may result in course removal or account suspension.
+              </p>
+              <ul class="tab-ul tab-ul--rules">
+                <li><i class="fa-solid fa-circle-xmark"></i> All content must be 100% original — no plagiarism</li>
+                <li><i class="fa-solid fa-circle-xmark"></i> Misleading titles, thumbnails, or descriptions are prohibited</li>
+                <li><i class="fa-solid fa-circle-xmark"></i> Respond to student questions within 48 hours</li>
+                <li><i class="fa-solid fa-circle-xmark"></i> Course content must be updated at least annually</li>
+                <li><i class="fa-solid fa-circle-xmark"></i> No promotion of external products without approval</li>
+              </ul>
+              <div class="tab-panel__actions">
+                <a href="#" class="btn btn--outline">
+                  Read Full Policy <i class="fa-solid fa-file-lines"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="tab-panel__image">
+              <img
+                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=520&q=80"
+                alt="Policy documents"
+                loading="lazy"
+              />
+            </div>
+
+          </div>
+        </div><!-- /panel-2 -->
+
+        <!-- Panel 3: Start with Courses -->
+        <div
+          class="tab-panel"
+          id="tab-panel-3"
+          role="tabpanel"
+          aria-labelledby="tab-btn-3"
+          hidden
+        >
+          <div class="tab-panel__inner">
+
+            <div class="tab-panel__content">
+              <h3 class="tab-panel__title">Build &amp; Publish Your First Course</h3>
+              <p class="tab-panel__desc">
+                Once approved, use our intuitive course builder to create rich, engaging content. Add video lectures, quizzes, assignments, and downloadable resources — all with zero coding.
+              </p>
+              <ul class="tab-ul">
+                <li><i class="fa-solid fa-circle-dot"></i> Drag-and-drop curriculum builder</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Upload video, audio, PDF &amp; interactive quizzes</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Set flexible pricing: free, one-time, or subscription</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Publish with one click — live instantly</li>
+                <li><i class="fa-solid fa-circle-dot"></i> Track earnings in real-time from your dashboard</li>
+              </ul>
+              <div class="tab-panel__actions">
+                <a href="#" class="btn btn--primary">
+                  Start Building <i class="fa-solid fa-rocket"></i>
+                </a>
+                <a href="#" class="btn btn--ghost">
+                  Watch Demo
+                </a>
+              </div>
+            </div>
+
+            <div class="tab-panel__image">
+              <img
+                src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?w=520&q=80"
+                alt="Course creation dashboard"
+                loading="lazy"
+              />
+            </div>
+
+          </div>
+        </div><!-- /panel-3 -->
+
+      </div><!-- /tab-panels -->
+
+    </div>
+  </section><!-- /how-section -->
+
+
+  <!-- ════════════════════════════════════════════════
+       PARALLAX STATS STRIP
+       (Numbers with parallax background)
+  ════════════════════════════════════════════════ -->
+  <section class="stats-parallax parallax-section" id="statsParallax">
+    <div class="parallax-bg parallax-bg--stats" id="parallaxStats"></div>
+    <div class="stats-parallax__overlay"></div>
+    <div class="site-container stats-parallax__grid">
+
+      <div class="stat-item reveal-up">
+        <div class="stat-item__icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <strong class="stat-item__num" data-count="3400">0</strong>
+        <span class="stat-item__plus">+</span>
+        <p class="stat-item__label">Active Instructors</p>
+      </div>
+
+      <div class="stat-item reveal-up" style="--delay:.1s">
+        <div class="stat-item__icon"><i class="fa-solid fa-users"></i></div>
+        <strong class="stat-item__num" data-count="120000">0</strong>
+        <span class="stat-item__plus">+</span>
+        <p class="stat-item__label">Global Students</p>
+      </div>
+
+      <div class="stat-item reveal-up" style="--delay:.2s">
+        <div class="stat-item__icon"><i class="fa-solid fa-book"></i></div>
+        <strong class="stat-item__num" data-count="980">0</strong>
+        <span class="stat-item__plus">+</span>
+        <p class="stat-item__label">Published Courses</p>
+      </div>
+
+      <div class="stat-item reveal-up" style="--delay:.3s">
+        <div class="stat-item__icon"><i class="fa-solid fa-earth-americas"></i></div>
+        <strong class="stat-item__num" data-count="165">0</strong>
+        <span class="stat-item__plus">+</span>
+        <p class="stat-item__label">Countries Reached</p>
+      </div>
+
+    </div>
+  </section><!-- /stats-parallax -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SECTION F: WHY TEACH HERE — BENEFIT CARDS
+  ════════════════════════════════════════════════ -->
+  <section class="why-section" id="whySection">
+    <div class="site-container">
+
+      <div class="section-header">
+        <p class="eyebrow eyebrow--center">
+          <i class="fa-solid fa-trophy"></i> Benefits
+        </p>
+        <h2 class="section-title section-title--center">
+          Why Teach on Eduma?
+        </h2>
+        <p class="section-subtitle">
+          Everything you need to build, grow, and monetize your teaching career — all in one powerful platform.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- Card 1 -->
+        <article class="why-card reveal-up">
+          <div class="why-card__icon why-card__icon--blue">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h3 class="why-card__title">Teach Your Passion</h3>
+          <p class="why-card__desc">
+            Create courses on any topic you love — from coding and design to cooking, music, and beyond. If you know it, there's a student for it.
+          </p>
+          <a href="#" class="why-card__link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="why-card reveal-up" style="--delay:.1s">
+          <div class="why-card__icon why-card__icon--green">
+            <i class="fa-solid fa-earth-americas"></i>
+          </div>
+          <h3 class="why-card__title">Reach Students Globally</h3>
+          <p class="why-card__desc">
+            Your course is visible to 120,000+ learners in 165 countries the moment you hit publish. No marketing budget needed to get started.
+          </p>
+          <a href="#" class="why-card__link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="why-card reveal-up" style="--delay:.2s">
+          <div class="why-card__icon why-card__icon--yellow">
+            <i class="fa-solid fa-sack-dollar"></i>
+          </div>
+          <h3 class="why-card__title">Earn Real Income</h3>
+          <p class="why-card__desc">
+            Keep up to 80% of every enrollment fee. Monthly payouts, full revenue transparency, and no hidden charges — ever.
+          </p>
+          <a href="#" class="why-card__link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="why-card reveal-up" style="--delay:.3s">
+          <div class="why-card__icon why-card__icon--purple">
+            <i class="fa-solid fa-medal"></i>
+          </div>
+          <h3 class="why-card__title">Build Your Brand</h3>
+          <p class="why-card__desc">
+            Get a dedicated instructor profile page, earn verified badges, collect reviews, and grow a loyal following of lifelong learners.
+          </p>
+          <a href="#" class="why-card__link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="why-card reveal-up" style="--delay:.0s">
+          <div class="why-card__icon why-card__icon--orange">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3 class="why-card__title">Powerful Analytics</h3>
+          <p class="why-card__desc">
+            Track enrollments, completion rates, student engagement, and revenue from a clean, real-time dashboard built for instructors.
+          </p>
+          <a href="#" class="why-card__link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="why-card reveal-up" style="--delay:.15s">
+          <div class="why-card__icon why-card__icon--teal">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <h3 class="why-card__title">24/7 Instructor Support</h3>
+          <p class="why-card__desc">
+            Our dedicated instructor success team is available around the clock via live chat, email, and priority phone support.
+          </p>
+          <a href="#" class="why-card__link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+      </div><!-- /cards-grid -->
+
+    </div>
+  </section><!-- /why-section -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SECTION G: PARALLAX CTA STRIP
+       ("Start Your Journey Today")
+  ════════════════════════════════════════════════ -->
+  <section class="cta-parallax parallax-section" id="ctaParallax">
+    <div class="parallax-bg parallax-bg--cta" id="parallaxCta"></div>
+    <div class="cta-parallax__overlay"></div>
+
+    <div class="site-container cta-parallax__inner">
+      <div class="cta-parallax__text">
+        <h2 class="cta-parallax__heading">
+          Start Your Instructor Journey Today
+        </h2>
+        <p class="cta-parallax__sub">
+          Join 3,400+ instructors. Share your knowledge. Change lives. Earn income you deserve.
+        </p>
+      </div>
+      <div class="cta-parallax__action">
+        <a href="#" class="btn btn--accent btn--xl">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          Become an Instructor
+        </a>
+        <a href="#howToBecome" class="btn btn--white-ghost btn--xl smooth-scroll">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </section><!-- /cta-parallax -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SECTION H: FOOTER
+       (4 columns + social icons + copyright)
+  ════════════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+
+    <!-- Top Footer: 4-column grid -->
+    <div class="site-container footer__grid">
+
+      <!-- Col 1: Brand -->
+      <div class="footer__col footer__col--brand">
+        <a href="#" class="footer__logo">
+          <i class="fa-solid fa-graduation-cap"></i>
+          edu<span>ma</span>
+        </a>
+        <p class="footer__about">
+          Eduma is a premium WordPress Education LMS Theme built to help anyone teach, learn, and grow online. Trusted by 120,000+ students worldwide.
+        </p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Twitter">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div><!-- /col-brand -->
+
+      <!-- Col 2: Company -->
+      <div class="footer__col">
+        <h4 class="footer__heading">Company</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press &amp; Media</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Partnerships</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Courses -->
+      <div class="footer__col">
+        <h4 class="footer__heading">Courses</h4>
+        <ul class="footer__links">
+          <li><a href="#">All Courses</a></li>
+          <li><a href="#">Technology</a></li>
+          <li><a href="#">Business</a></li>
+          <li><a href="#">Photography</a></li>
+          <li><a href="#">Marketing</a></li>
+          <li><a href="#">Teaching Online</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Support + Contact -->
+      <div class="footer__col">
+        <h4 class="footer__heading">Support</h4>
+        <ul class="footer__links">
+          <li><a href="#">Help Center / FAQs</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+        <div class="footer__contact">
+          <p><i class="fa-solid fa-phone"></i> (+88) 1990 6886</p>
+          <p><i class="fa-regular fa-envelope"></i> info@eduma.com</p>
+        </div>
+      </div>
+
+    </div><!-- /footer__grid -->
+
+    <!-- Bottom bar: copyright -->
+    <div class="footer__bottom">
+      <div class="site-container footer__bottom-inner">
+        <p class="footer__copy">
+          &copy; 2025 <strong>Eduma</strong>. All rights reserved. Built with
+          <i class="fa-solid fa-heart" style="color:#e74c3c;"></i> by Nisha Soni.
+        </p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+
+  </footer><!-- /footer -->
+
+
+  <!-- ── Back to Top button ── -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+
+  <!-- ── Main JavaScript ── -->
+  <script src="script.js"></script>
+
+</body>
+</html>
